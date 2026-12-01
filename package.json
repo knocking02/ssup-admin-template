@@ -1,0 +1,17 @@
+{
+  "name": "create-kosme",
+  "version": "0.0.1",
+  "description": "중진공 차세대 신규 업무 프로젝트 생성 CLI",
+  "type": "module",
+  "bin": {
+    "create-kosme": "./bin/index.js"
+  },
+  "scripts": {
+    "dev": "node ./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,319 @@
+/* 전체 업무 화면 */
+.page {
+  --primary: #1677d2;
+  --text: #475569;
+  --heading: #334155;
+  --secondary: #64748b;
+  --border: #dce3eb;
+  --background: #f5f7fa;
+  --selected: #e8f2fc;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  container-type: inline-size;
+
+  width: 100%;
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  background-color: #ffffff;
+  color: var(--text);
+
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* 화면 제목 */
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 36px;
+  padding: 0 4px;
+}
+
+.heading h1 {
+  margin: 0;
+
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--heading);
+}
+
+/* 공통 버튼 영역 */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.page :global(.ant-btn) {
+  height: 28px;
+  padding: 0 12px;
+
+  font-size: 12px;
+  font-weight: 400;
+  border-radius: 4px;
+
+  box-shadow: none;
+}
+
+.page :global(.ant-btn-primary) {
+  background-color: var(--primary);
+}
+
+.page :global(.ant-btn-primary:not(:disabled):hover) {
+  background-color: #4096df;
+}
+
+/* 조회 조건 */
+.filter {
+  display: grid;
+  grid-template-columns:
+    64px 270px
+    64px 140px
+    64px 140px;
+
+  align-items: center;
+  justify-content: start;
+
+  gap: 6px 8px;
+  padding: 8px 12px;
+
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.filter > label {
+  font-weight: 500;
+}
+
+/* 조회 조건 Select */
+.filter > :global(.ant-select) {
+  width: 140px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* 조회 조건 DatePicker */
+.filter .dates :global(.ant-picker) {
+  width: 125px;
+  max-width: 125px;
+  min-width: 0;
+}
+.dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+}
+.dates :global(.ant-picker) {
+  flex: 1;
+  min-width: 0;
+  max-width: 140px;
+}
+.inlineLabel {
+  flex-shrink: 0;
+  font-size: 12px;
+}
+.page :global(.ant-input:not(textarea)),
+.page :global(.ant-input-affix-wrapper),
+.page :global(.ant-select-single),
+.page :global(.ant-picker) {
+  height: 28px;
+  min-width: 0;
+  font-size: 12px;
+  border-radius: 4px;
+}
+.page :global(.ant-picker-input > input),
+.page :global(.ant-select-selection-item),
+.page :global(.ant-input) {
+  font-size: 12px;
+  color: var(--text);
+}
+.page :global(.ant-input[readonly]) {
+  background: #f8fafc;
+}
+
+/* 영역 제목 */
+.gridHeading,
+.detailHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 28px;
+  padding: 0 2px;
+}
+.gridHeading h2,
+.detailHeading h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--heading);
+}
+.gridHeading h2::before,
+.detailHeading h2::before {
+  content: "";
+  width: 3px;
+  height: 13px;
+  background: var(--primary);
+  border-radius: 1px;
+}
+.count {
+  font-size: 12px;
+  color: var(--secondary);
+}
+.count strong {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* 조회 결과 테이블 */
+.grid {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.grid :global(.ant-table) {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--secondary);
+}
+.grid :global(.ant-table-thead > tr > th) {
+  height: 32px;
+  padding: 0 8px !important;
+  background: #eaf0f6 !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.grid :global(.ant-table-tbody > tr > td) {
+  height: 28px;
+  padding: 0 8px !important;
+  border-color: #e5eaf0 !important;
+  color: var(--secondary) !important;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.grid :global(.ant-table-tbody > tr) {
+  height: 28px;
+  cursor: pointer;
+}
+.grid :global(.ant-table-tbody > tr:nth-child(even) > td) {
+  background: #f8fafc;
+}
+.grid :global(.ant-table-tbody > tr:hover > td) {
+  background: #f0f6fc !important;
+}
+.grid :global(.ant-table-tbody) .selected > td {
+  background: var(--selected) !important;
+}
+.file {
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+/* 개선요청 입력 영역 */
+.detailHeading {
+  margin-top: 4px;
+}
+.detail {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 2fr) 100px minmax(0, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.detail > label {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  background: #f0f4f8;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+}
+.field {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  min-height: 36px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+  background: #fff;
+}
+.field > :global(.ant-select),
+.field > :global(.ant-input),
+.field > :global(.ant-input-affix-wrapper) {
+  width: 100%;
+  min-width: 0;
+}
+.checks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+.checks :global(.ant-checkbox-wrapper) {
+  margin-inline-start: 0;
+  font-size: 12px;
+  color: var(--text);
+}
+.fullField {
+  grid-column: span 3;
+  align-items: stretch;
+}
+.description {
+  width: 100%;
+  min-height: 100px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text);
+  border-radius: 4px;
+  resize: vertical;
+}
+
+/* 업무 영역 너비에 따른 배치 */
+.field .dates {
+  flex-wrap: wrap;
+}
+@container (max-width: 1000px) {
+  .detail {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+  .fullField {
+    grid-column: span 1;
+  }
+}
+@container (max-width: 850px) {
+  .filter {
+    grid-template-columns: 64px minmax(0, 270px) 64px minmax(0, 140px);
+  }
+}
+@container (max-width: 600px) {
+  .filter {
+    grid-template-columns: 64px minmax(0, 270px);
+  }
+  .dates {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,127 @@
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background-color: #ddebf8;
+  background-image: url("../../assets/images/login-bg.png");
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: auto 85%;
+
+  font-family: "Malgun Gothic", sans-serif;
+}
+
+/* 로고 및 시스템 안내 */
+.brand {
+  position: absolute;
+  top: 7.5%;
+  left: 7%;
+}
+
+.brand img {
+  display: block;
+  width: 560px;
+  max-width: 100%;
+}
+
+.brand p {
+  margin-top: 14px;
+  font-size: 19px;
+  font-weight: 300;
+  color: #64717d;
+}
+
+/* 로그인 영역 */
+.loginBox {
+  position: absolute;
+  top: 56.5%;
+  right: 11.5%;
+  transform: translateY(-50%);
+
+  box-sizing: border-box;
+  width: 34%;
+  max-width: 640px;
+  min-width: 420px;
+
+  padding: 55px 55px 90px;
+
+  background-color: #fff;
+  border: 1px solid #cfcfcf;
+}
+
+/* 로그인 제목 */
+.title {
+  margin: 0 0 30px;
+  font-size: 48px;
+  font-weight: 500;
+  color: #4e5968;
+}
+
+/* 입력창 */
+.input {
+  height: 70px;
+  padding: 0 16px;
+
+  font-size: 22px;
+  background-color: #e7eef9;
+  border: 1px solid #bfc5cc;
+  border-radius: 0;
+}
+
+.input :global(.ant-input) {
+  font-size: 22px;
+  background-color: transparent;
+}
+
+/* Form Item 간격 */
+.loginBox :global(.ant-form-item) {
+  margin-bottom: 20px;
+}
+
+/* 인증서 로그인 버튼 */
+.loginButton {
+  height: 84px;
+  font-size: 28px;
+  font-weight: 400;
+  background-color: #306397;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.loginButton:hover {
+  background-color: #285786 !important;
+}
+
+/* 안내 문구 */
+.notice {
+  margin: 18px 0 0;
+  text-align: center;
+  font-size: 18px;
+  color: #ff6338;
+}
+
+/* 작은 화면 대응 */
+@media (max-width: 1000px) {
+  .brand {
+    left: 5%;
+    right: 5%;
+  }
+
+  .brand img {
+    width: 450px;
+  }
+
+  .brand p {
+    font-size: 15px;
+  }
+
+  .loginBox {
+    right: 50%;
+    transform: translate(50%, -50%);
+    width: 85%;
+    min-width: 0;
+    padding: 40px;
+  }
+}

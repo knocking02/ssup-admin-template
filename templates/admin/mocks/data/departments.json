@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "code": "SUCCESS",
+  "message": "요청이 성공적으로 처리되었습니다.",
+  "data": [
+    { "code": "DEV", "name": "개발팀" },
+    { "code": "PLAN", "name": "기획팀" },
+    { "code": "OPS", "name": "운영팀" }
+  ]
+}

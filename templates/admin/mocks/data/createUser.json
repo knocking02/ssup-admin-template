@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "code": "SUCCESS",
+  "message": "사용자가 등록되었습니다.",
+  "data": {
+    "id": 4,
+    "name": "홍길동",
+    "email": "hong@test.com"
+  }
+}

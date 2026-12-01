@@ -1,0 +1,516 @@
+{
+  "success": true,
+  "code": "SUCCESS",
+  "message": "요청이 성공적으로 처리되었습니다.",
+  "data": {
+    "rows": [
+      {
+        "id": 1,
+        "name": "홍길동",
+        "department": "개발팀",
+        "status": "ACTIVE"
+      },
+      {
+        "id": 2,
+        "name": "김철수",
+        "department": "기획팀",
+        "createdAt": "2026-11-24T09:30:00",
+        "salary": 3500000
+      },
+      {
+        "id": 3,
+        "name": "이영희",
+        "department": "운영팀",
+        "status": "INACTIVE",
+        "salary": 5700000
+      },
+      {
+        "id": 4,
+        "name": "박민준",
+        "department": "인사팀",
+        "status": "ACTIVE"
+      },
+      {
+        "id": 5,
+        "name": "최서연",
+        "department": "회계팀"
+      },
+      {
+        "id": 6,
+        "name": "정지훈",
+        "department": "개발팀"
+      },
+      {
+        "id": 7,
+        "name": "강수빈",
+        "department": "기획팀"
+      },
+      {
+        "id": 8,
+        "name": "조현우",
+        "department": "운영팀"
+      },
+      {
+        "id": 9,
+        "name": "윤지민",
+        "department": "인사팀"
+      },
+      {
+        "id": 10,
+        "name": "장도윤",
+        "department": "회계팀"
+      },
+      {
+        "id": 11,
+        "name": "임하은",
+        "department": "개발팀"
+      },
+      {
+        "id": 12,
+        "name": "한지호",
+        "department": "기획팀"
+      },
+      {
+        "id": 13,
+        "name": "오유진",
+        "department": "운영팀"
+      },
+      {
+        "id": 14,
+        "name": "서준혁",
+        "department": "인사팀"
+      },
+      {
+        "id": 15,
+        "name": "신예린",
+        "department": "회계팀"
+      },
+      {
+        "id": 16,
+        "name": "권태양",
+        "department": "개발팀"
+      },
+      {
+        "id": 17,
+        "name": "황다은",
+        "department": "기획팀"
+      },
+      {
+        "id": 18,
+        "name": "안서준",
+        "department": "운영팀"
+      },
+      {
+        "id": 19,
+        "name": "송채원",
+        "department": "인사팀"
+      },
+      {
+        "id": 20,
+        "name": "류민재",
+        "department": "회계팀"
+      },
+      {
+        "id": 21,
+        "name": "홍길동",
+        "department": "개발팀"
+      },
+      {
+        "id": 22,
+        "name": "김철수",
+        "department": "기획팀"
+      },
+      {
+        "id": 23,
+        "name": "이영희",
+        "department": "운영팀"
+      },
+      {
+        "id": 24,
+        "name": "박민준",
+        "department": "인사팀"
+      },
+      {
+        "id": 25,
+        "name": "최서연",
+        "department": "회계팀"
+      },
+      {
+        "id": 26,
+        "name": "정지훈",
+        "department": "개발팀"
+      },
+      {
+        "id": 27,
+        "name": "강수빈",
+        "department": "기획팀"
+      },
+      {
+        "id": 28,
+        "name": "조현우",
+        "department": "운영팀"
+      },
+      {
+        "id": 29,
+        "name": "윤지민",
+        "department": "인사팀"
+      },
+      {
+        "id": 30,
+        "name": "장도윤",
+        "department": "회계팀"
+      },
+      {
+        "id": 31,
+        "name": "임하은",
+        "department": "개발팀"
+      },
+      {
+        "id": 32,
+        "name": "한지호",
+        "department": "기획팀"
+      },
+      {
+        "id": 33,
+        "name": "오유진",
+        "department": "운영팀"
+      },
+      {
+        "id": 34,
+        "name": "서준혁",
+        "department": "인사팀"
+      },
+      {
+        "id": 35,
+        "name": "신예린",
+        "department": "회계팀"
+      },
+      {
+        "id": 36,
+        "name": "권태양",
+        "department": "개발팀"
+      },
+      {
+        "id": 37,
+        "name": "황다은",
+        "department": "기획팀"
+      },
+      {
+        "id": 38,
+        "name": "안서준",
+        "department": "운영팀"
+      },
+      {
+        "id": 39,
+        "name": "송채원",
+        "department": "인사팀"
+      },
+      {
+        "id": 40,
+        "name": "류민재",
+        "department": "회계팀"
+      },
+      {
+        "id": 41,
+        "name": "홍길동",
+        "department": "개발팀"
+      },
+      {
+        "id": 42,
+        "name": "김철수",
+        "department": "기획팀"
+      },
+      {
+        "id": 43,
+        "name": "이영희",
+        "department": "운영팀"
+      },
+      {
+        "id": 44,
+        "name": "박민준",
+        "department": "인사팀"
+      },
+      {
+        "id": 45,
+        "name": "최서연",
+        "department": "회계팀"
+      },
+      {
+        "id": 46,
+        "name": "정지훈",
+        "department": "개발팀"
+      },
+      {
+        "id": 47,
+        "name": "강수빈",
+        "department": "기획팀"
+      },
+      {
+        "id": 48,
+        "name": "조현우",
+        "department": "운영팀"
+      },
+      {
+        "id": 49,
+        "name": "윤지민",
+        "department": "인사팀"
+      },
+      {
+        "id": 50,
+        "name": "장도윤",
+        "department": "회계팀"
+      },
+      {
+        "id": 51,
+        "name": "임하은",
+        "department": "개발팀"
+      },
+      {
+        "id": 52,
+        "name": "한지호",
+        "department": "기획팀"
+      },
+      {
+        "id": 53,
+        "name": "오유진",
+        "department": "운영팀"
+      },
+      {
+        "id": 54,
+        "name": "서준혁",
+        "department": "인사팀"
+      },
+      {
+        "id": 55,
+        "name": "신예린",
+        "department": "회계팀"
+      },
+      {
+        "id": 56,
+        "name": "권태양",
+        "department": "개발팀"
+      },
+      {
+        "id": 57,
+        "name": "황다은",
+        "department": "기획팀"
+      },
+      {
+        "id": 58,
+        "name": "안서준",
+        "department": "운영팀"
+      },
+      {
+        "id": 59,
+        "name": "송채원",
+        "department": "인사팀"
+      },
+      {
+        "id": 60,
+        "name": "류민재",
+        "department": "회계팀"
+      },
+      {
+        "id": 61,
+        "name": "홍길동",
+        "department": "개발팀"
+      },
+      {
+        "id": 62,
+        "name": "김철수",
+        "department": "기획팀"
+      },
+      {
+        "id": 63,
+        "name": "이영희",
+        "department": "운영팀"
+      },
+      {
+        "id": 64,
+        "name": "박민준",
+        "department": "인사팀"
+      },
+      {
+        "id": 65,
+        "name": "최서연",
+        "department": "회계팀"
+      },
+      {
+        "id": 66,
+        "name": "정지훈",
+        "department": "개발팀"
+      },
+      {
+        "id": 67,
+        "name": "강수빈",
+        "department": "기획팀"
+      },
+      {
+        "id": 68,
+        "name": "조현우",
+        "department": "운영팀"
+      },
+      {
+        "id": 69,
+        "name": "윤지민",
+        "department": "인사팀"
+      },
+      {
+        "id": 70,
+        "name": "장도윤",
+        "department": "회계팀"
+      },
+      {
+        "id": 71,
+        "name": "임하은",
+        "department": "개발팀"
+      },
+      {
+        "id": 72,
+        "name": "한지호",
+        "department": "기획팀"
+      },
+      {
+        "id": 73,
+        "name": "오유진",
+        "department": "운영팀"
+      },
+      {
+        "id": 74,
+        "name": "서준혁",
+        "department": "인사팀"
+      },
+      {
+        "id": 75,
+        "name": "신예린",
+        "department": "회계팀"
+      },
+      {
+        "id": 76,
+        "name": "권태양",
+        "department": "개발팀"
+      },
+      {
+        "id": 77,
+        "name": "황다은",
+        "department": "기획팀"
+      },
+      {
+        "id": 78,
+        "name": "안서준",
+        "department": "운영팀"
+      },
+      {
+        "id": 79,
+        "name": "송채원",
+        "department": "인사팀"
+      },
+      {
+        "id": 80,
+        "name": "류민재",
+        "department": "회계팀"
+      },
+      {
+        "id": 81,
+        "name": "홍길동",
+        "department": "개발팀"
+      },
+      {
+        "id": 82,
+        "name": "김철수",
+        "department": "기획팀"
+      },
+      {
+        "id": 83,
+        "name": "이영희",
+        "department": "운영팀"
+      },
+      {
+        "id": 84,
+        "name": "박민준",
+        "department": "인사팀"
+      },
+      {
+        "id": 85,
+        "name": "최서연",
+        "department": "회계팀"
+      },
+      {
+        "id": 86,
+        "name": "정지훈",
+        "department": "개발팀"
+      },
+      {
+        "id": 87,
+        "name": "강수빈",
+        "department": "기획팀"
+      },
+      {
+        "id": 88,
+        "name": "조현우",
+        "department": "운영팀"
+      },
+      {
+        "id": 89,
+        "name": "윤지민",
+        "department": "인사팀"
+      },
+      {
+        "id": 90,
+        "name": "장도윤",
+        "department": "회계팀"
+      },
+      {
+        "id": 91,
+        "name": "임하은",
+        "department": "개발팀"
+      },
+      {
+        "id": 92,
+        "name": "한지호",
+        "department": "기획팀"
+      },
+      {
+        "id": 93,
+        "name": "오유진",
+        "department": "운영팀"
+      },
+      {
+        "id": 94,
+        "name": "서준혁",
+        "department": "인사팀"
+      },
+      {
+        "id": 95,
+        "name": "신예린",
+        "department": "회계팀"
+      },
+      {
+        "id": 96,
+        "name": "권태양",
+        "department": "개발팀"
+      },
+      {
+        "id": 97,
+        "name": "황다은",
+        "department": "기획팀"
+      },
+      {
+        "id": 98,
+        "name": "안서준",
+        "department": "운영팀"
+      },
+      {
+        "id": 99,
+        "name": "송채원",
+        "department": "인사팀"
+      },
+      {
+        "id": 100,
+        "name": "류민재",
+        "department": "회계팀"
+      }
+    ],
+    "totalCount": 100
+  }
+}
