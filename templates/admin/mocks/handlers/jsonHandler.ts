@@ -1,9 +1,9 @@
-import type { Connect } from "vite";
+import type { IncomingMessage, ServerResponse } from "node:http";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 export function jsonHandler(fileName: string) {
-  return async (_req: Connect.IncomingMessage, res: Connect.ServerResponse) => {
+  return async (_req: IncomingMessage, res: ServerResponse) => {
     try {
       const filePath = path.resolve(process.cwd(), "mocks/data", fileName);
 

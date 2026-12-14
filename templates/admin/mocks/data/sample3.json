@@ -1,0 +1,82 @@
+{
+  "success": true,
+  "code": "SUCCESS",
+  "message": "요청이 성공적으로 처리되었습니다.",
+  "data": [
+    {
+      "id": 1,
+      "year": "2019",
+      "totalAssets": 0,
+      "totalEquity": 0,
+      "totalLiabilities": 0,
+      "debtRatio": 0,
+      "sales": 0,
+      "operatingProfit": 0,
+      "operatingProfitRate": 0,
+      "netIncome": 0,
+      "netIncomeRate": 0,
+      "employeeCount": 0,
+      "exportAmount": 0
+    },
+    {
+      "id": 2,
+      "year": "2017",
+      "totalAssets": 10070347,
+      "totalEquity": 5926623,
+      "totalLiabilities": 4143725,
+      "debtRatio": 69.92,
+      "sales": 2120,
+      "operatingProfit": -424438,
+      "operatingProfitRate": -20017.63,
+      "netIncome": -386518,
+      "netIncomeRate": -18229.24,
+      "employeeCount": 0,
+      "exportAmount": 0
+    },
+    {
+      "id": 3,
+      "year": "2016",
+      "totalAssets": 7329854,
+      "totalEquity": 6313141,
+      "totalLiabilities": 1016713,
+      "debtRatio": 16.1,
+      "sales": 0,
+      "operatingProfit": -135513,
+      "operatingProfitRate": 0,
+      "netIncome": -37422,
+      "netIncomeRate": 0,
+      "employeeCount": 10,
+      "exportAmount": 0
+    },
+    {
+      "id": 4,
+      "year": "2015",
+      "totalAssets": 6360666,
+      "totalEquity": 6350563,
+      "totalLiabilities": 10102,
+      "debtRatio": 0.16,
+      "sales": 0,
+      "operatingProfit": -95099,
+      "operatingProfitRate": 0,
+      "netIncome": -34718,
+      "netIncomeRate": 0,
+      "employeeCount": 3,
+      "exportAmount": 0
+    },
+    {
+      "id": 5,
+      "year": "2014",
+      "totalAssets": 2291734,
+      "totalEquity": 2285282,
+      "totalLiabilities": 6452,
+      "debtRatio": 0.28,
+      "sales": 0,
+      "operatingProfit": -16193,
+      "operatingProfitRate": 0,
+      "netIncome": -14718,
+      "netIncomeRate": 0,
+      "employeeCount": 0,
+      "exportAmount": 0
+    }
+  ]
+}

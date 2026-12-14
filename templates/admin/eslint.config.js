@@ -24,6 +24,7 @@ export default defineConfig([
     files: ["src/router/**/*.{ts,tsx}"],
     rules: {
       "react-refresh/only-export-components": "off",
+      "@typescript-eslint/no-explicit-any": "off",
     },
   },
 ]);

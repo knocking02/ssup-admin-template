@@ -1,9 +1,10 @@
-import { CommonGrid, useServerPagination } from "@kosme/common";
-import type { CommonColDef } from "@kosme/common";
+import { CommonGrid } from "@kosme/common/components";
+import type { CommonColDef } from "@kosme/common/components";
 import { usersApi } from "@/api/services/usersApi";
 import { queryKeys } from "@/api/queryKeys";
 import { useState } from "react";
 import { Button, Input, Space, Tag } from "@kosme/common/components";
+import { useServerPagination } from "@kosme/common/hooks";
 
 interface User {
   id: number;

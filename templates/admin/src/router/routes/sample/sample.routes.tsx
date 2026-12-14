@@ -1,24 +1,33 @@
-import GridTest from "@/pages/sample/GridTest";
-import { lazy, Suspense } from "react";
+import { lazy } from "react";
 import type { RouteObject } from "react-router";
 
-const SamplePage = lazy(() => import("@/pages/sample/SamplePage"));
+const SamplePage = lazy(() => import("@/pages/sample/page01/SamplePage"));
+const SamplePage02 = lazy(() => import("@/pages/sample/page02/SamplePage02"));
+const SamplePageDetail02 = lazy(
+  () => import("@/pages/sample/page02/SamplePageDetail02"),
+);
 
 export const sampleRoutes: RouteObject[] = [
   {
     path: "sample",
-    element: (
-      <Suspense fallback={null}>
-        <SamplePage />
-      </Suspense>
-    ),
-  },
-  {
-    path: "sample2",
-    element: (
-      <Suspense fallback={null}>
-        <GridTest />
-      </Suspense>
-    ),
+    children: [
+      {
+        path: "page01",
+        element: <SamplePage />,
+      },
+      {
+        path: "page02",
+        children: [
+          {
+            index: true,
+            element: <SamplePage02 />,
+          },
+          {
+            path: "detail",
+            element: <SamplePageDetail02 />,
+          },
+        ],
+      },
+    ],
   },
 ];

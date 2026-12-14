@@ -1,4 +1,5 @@
-import { Button, useApiQuery } from "@kosme/common";
+import { Button } from "@kosme/common/components";
+import { useApiQuery } from "@kosme/common/hooks";
 import { usersApi } from "@/api/services/usersApi";
 import { queryKeys } from "@/api/queryKeys";
 
