@@ -25,7 +25,7 @@ export default function FundApplication01() {
   const defaultValue = {
     onlineApplyNo: "354552",
     managementNo: "201701327",
-    customerNo: "216050310006101",
+    customerNo: "100001",
     industryCode: "25923_11",
     companyNo: "216050310006101",
     companyName: "한국표면처리(주)",
@@ -105,7 +105,7 @@ export default function FundApplication01() {
 
         <Form.Item label="기업명" name="companyNo" rules={required}>
           <CommonSearchInput
-            config={company}
+            config={companySearch}
             onSelect={(row) => console.log(row)}
           ></CommonSearchInput>
         </Form.Item>
