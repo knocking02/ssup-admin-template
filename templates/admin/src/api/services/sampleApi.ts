@@ -1,5 +1,5 @@
 import { api } from "@/api";
-import type { DataList } from "@kosme/common";
+import type { DataList, DataRow } from "@kosme/common";
 import type { ApiResponse } from "@kosme/common/api";
 
 export type Sample1 = {
@@ -20,12 +20,15 @@ export type Sample1 = {
 };
 
 export const sampleApi = {
-  getList1: (params?: object) =>
+  getList1: (params?: DataRow) =>
     api.get<ApiResponse<Sample1[]>>("/sample1", { params }),
 
-  getList2: (params?: object) =>
+  getList2: (params?: DataRow) =>
     api.get<ApiResponse<DataList>>("/sample2", { params }),
 
-  getList3: (params?: object) =>
+  getList3: (params?: DataRow) =>
     api.get<ApiResponse<DataList>>("/sample3", { params }),
+
+  saveUserInfo: (params?: DataRow) =>
+    api.post<ApiResponse<DataRow>>("/sample4/saveUserInfo", params),
 };

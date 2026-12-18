@@ -21,6 +21,7 @@ export function mockApi(): Plugin {
         "/api/sample1": "sample1.json",
         "/api/sample2": "sample2.json",
         "/api/sample3": "sample3.json",
+        "/api/sample4/saveUserInfo": "saveUserInfo.json",
       };
 
       Object.entries(mockRoutes).forEach(([url, fileName]) => {

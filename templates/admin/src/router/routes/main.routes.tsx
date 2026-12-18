@@ -4,7 +4,8 @@ import type { RouteObject } from "react-router";
 import MainLayout from "@/layouts/MainLayout";
 import AuthGuard from "@/router/guards/AuthGuard";
 
-import { sampleAllRoutes } from "./sample";
+import { workRoutes } from "./work.routes";
+import Main from "@/pages/main/Main";
 
 export const mainRoutes: RouteObject[] = [
   {
@@ -16,9 +17,14 @@ export const mainRoutes: RouteObject[] = [
         children: [
           {
             index: true,
-            element: <Navigate to="/sample" replace />,
+            element: <Navigate to="/main" replace></Navigate>,
           },
-          ...sampleAllRoutes,
+          {
+            path: "main",
+            element: <Main />,
+          },
+
+          ...workRoutes,
         ],
       },
     ],

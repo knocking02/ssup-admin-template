@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "code": "SUCCESS",
+  "message": "사용자가 정보가 저장되었습니다.",
+  "data": {
+    "userId": "0103163",
+    "userName": "홍길동",
+    "email": "sample@example.com"
+  }
+}

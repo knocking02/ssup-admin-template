@@ -149,7 +149,7 @@ export default function Pending({ title }: PendingProps) {
 
       <div style={{ marginTop: 10 }}>
         <CommonGrid
-          rowData={rowData}
+          rowData={[...(rowData ?? [])]}
           columnDefs={columnDefs}
           loading={isLoading}
           showRowNumber={true}

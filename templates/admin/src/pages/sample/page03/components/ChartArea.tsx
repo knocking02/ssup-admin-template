@@ -1,7 +1,12 @@
-import { Col, CommonChart, Row } from "@kosme/common/components";
+import {
+  Col,
+  CommonChart,
+  Row,
+  type EChartsOption,
+} from "@kosme/common/components";
 
 export default function ChartArea() {
-  const chartOption1 = {
+  const chartOption1: EChartsOption = {
     series: [
       {
         barMaxWidth: 48,
@@ -15,12 +20,15 @@ export default function ChartArea() {
     },
   };
 
-  const chartOption2 = {
+  const chartOption2: EChartsOption = {
     series: [
       {
-        barMaxWidth: 48,
         data: [109703, 108194, 98900],
-        name: "직접대출 건수",
+        type: "line",
+      },
+      {
+        barMaxWidth: 48,
+        data: [77596, 76021, 71968],
         type: "bar",
       },
     ],
@@ -29,13 +37,16 @@ export default function ChartArea() {
     },
   };
 
-  const chartOption3 = {
+  const chartOption3: EChartsOption = {
     series: [
       {
         barMaxWidth: 48,
         data: [16384465, 16189180, 16035726],
         name: "직접대출 직대잔액",
         type: "bar",
+        itemStyle: {
+          color: "orange",
+        },
       },
     ],
     xAxis: {
